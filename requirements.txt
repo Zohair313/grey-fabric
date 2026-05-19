@@ -1,0 +1,11 @@
+asgiref==3.11.1
+charset-normalizer==3.4.7
+django-cors-headers==4.9.0
+django-import-export==4.4.1
+Django==6.0.5
+djangorestframework==3.17.1
+pillow==12.2.0
+reportlab==4.5.1
+sqlparse==0.5.5
+tablib==3.9.0
+tzdata==2026.2
